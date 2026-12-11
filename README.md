@@ -6,6 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vineetsing9019.github.io-15171A?style=for-the-badge)](https://vineetsing9019.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vineetsing--girase-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vineetsing-girase)
+[![Resume](https://img.shields.io/badge/Resume-PDF-1f3a5f?style=for-the-badge)](https://vineetsing9019.github.io/assets/Vineetsing_Girase_Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-vinygirase@gmail.com-555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinygirase@gmail.com)
 
 </div>
@@ -14,6 +15,7 @@
 
 ## About me
 
+- **Software Developer Intern at Tsunami by HTI** (Sep–Dec 2026): helped move a live training platform to PostgreSQL (117,000+ records, 57 tables) and wrote SQL for 220+ backend workflows
 - BCA graduate (First Class, 2025), trained in **Java Full Stack Development at I.T. Vedant** (2026)
 - I build REST APIs with **Spring Boot and Spring Data JPA**, secure them with **Spring Security and JWT**, store data in **MySQL** and connect them to **React** front ends
 - Every project below has its source code here, and most have a live demo
