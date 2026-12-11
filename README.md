@@ -1,44 +1,38 @@
 <div align="center">
 
-# Hi, I'm Vineetsing Girase 👋
+# Vineetsing Girase
 
-**Java Full Stack Developer** · Spring Boot · Spring Security · React · MySQL
+**Java Full Stack Developer** · Spring Boot · Spring Security · MySQL · React
 
-[![Portfolio](https://img.shields.io/badge/▶_Portfolio-The_Series-E50914?style=for-the-badge)](https://vineetsing9019.github.io/portfolio/?who=recruiter)
+[![Portfolio](https://img.shields.io/badge/Portfolio-vineetsing9019.github.io-15171A?style=for-the-badge)](https://vineetsing9019.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vineetsing--girase-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vineetsing-girase)
 [![Email](https://img.shields.io/badge/Email-vinygirase@gmail.com-555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinygirase@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-PDF-1f3a5f?style=for-the-badge)](https://vineetsing9019.github.io/portfolio/assets/Vineetsing_Girase_Resume.pdf)
 
 </div>
 
 ---
 
-### 🎬 [Watch my portfolio: Vineetsing, The Series →](https://vineetsing9019.github.io/portfolio/?who=recruiter)
+## About me
 
-A streaming-style portfolio: pick a profile, then browse my projects, experience, skills and certifications as rows of shows.
+- BCA graduate (First Class, 2025), trained in **Java Full Stack Development at I.T. Vedant** (2026)
+- I build REST APIs with **Spring Boot and Spring Data JPA**, secure them with **Spring Security and JWT**, store data in **MySQL** and connect them to **React** front ends
+- Every project below has its source code here, and most have a live demo
+- Badlapur, Mumbai · open to **entry-level Java Full Stack / Java Backend Developer roles**
 
----
-
-## 👨‍💻 About me
-
-- First Class **BCA graduate (2025)**, completing **Java Full Stack Development at I.T. Vedant** (Dec 2026)
-- I build secure **REST APIs with Spring Boot and Spring Security**, front ends with **React**, and normalized **MySQL** databases
-- I ship projects people can actually open, and I push practice code to GitHub **every day**
-- 📍 Badlapur, Maharashtra · open to **entry-level Java / Full Stack Developer roles**
-
-## 🚀 Featured projects
+## Projects
 
 | Project | What it does | Tech | Links |
 |---|---|---|---|
-| **MiTu AI Assistant** | Chat with your PDFs: answers with page citations using RAG; photo → anime-style art | Java 21 · Spring Boot 3 · Gemini · Docker | [Live](https://mitu-ai.onrender.com) · [Code](https://github.com/Vineetsing9019/MiTu-AI) |
+| **ShopKart** | Online shop: products, search, cart; USER / ADMIN roles with JWT login | Spring Boot · Spring Security · JWT · JPA · MySQL · React | [Code](https://github.com/Vineetsing9019/ShopKart) |
+| **PetHaven** | Shelter REST API: users request a pet, admins approve or reject; BCrypt, roles, paging | Spring Boot · Spring Security · MySQL · JUnit · Mockito | [Code](https://github.com/Vineetsing9019/PetHaven) |
+| **MiTu AI** | Chat with your PDFs: answers with page citations using RAG | Java 21 · Spring Boot 3 · Gemini · Docker | [Live](https://mitu-ai.onrender.com) · [Code](https://github.com/Vineetsing9019/MiTu-AI) |
+| **Paw Friends** | Pet adoption website: browse, filter, adopt; admin approves requests | React · React Router · React Hook Form · Bootstrap 5 | [Live](https://vineetsing9019.github.io/pet-adoption-website/) · [Code](https://github.com/Vineetsing9019/pet-adoption-website) |
 | **Mehfil** | Online Antakshari: friends join from a WhatsApp link and sing over live voice and video | Node.js · Socket.IO · WebRTC | [Live](https://mehfil-antakshari.onrender.com) · [Code](https://github.com/Vineetsing9019/mehfil-antakshari) |
-| **PetHaven** | Pet adoption REST API with USER / ADMIN roles, BCrypt and an approve / reject workflow | Spring Boot · Spring Security · JPA · MySQL · JUnit | [Code](https://github.com/Vineetsing9019/PetHaven) |
-| **Currency Converter** | Live exchange rates for 8 currencies | JavaScript · Fetch API | [Live](https://vineetsing9019.github.io/JavaScriptProject/) · [Code](https://github.com/Vineetsing9019/JavaScriptProject) |
-| **Paw Friends** | Responsive pet adoption website | HTML · CSS · Bootstrap 5 | [Live](https://vineetsing9019.github.io/pet-adoption-website/) · [Code](https://github.com/Vineetsing9019/pet-adoption-website) |
-| **Pet CRUD App** | Console CRUD app with the DAO pattern and PreparedStatement | Core Java · JDBC · MySQL | [Code](https://github.com/Vineetsing9019/JavaProject) |
-| **Pet Adoption DB** | Normalized schema with an ER diagram, keys, joins and aggregates | MySQL | [Code](https://github.com/Vineetsing9019/SQLProject) |
+| **Currency Converter** | Live exchange rates for 166 currencies | JavaScript · Fetch API | [Live](https://vineetsing9019.github.io/JavaScriptProject/) · [Code](https://github.com/Vineetsing9019/JavaScriptProject) |
+| **Pet Management System** | Console CRUD app with the DAO pattern and PreparedStatement | Core Java · JDBC · MySQL | [Code](https://github.com/Vineetsing9019/JavaProject) |
+| **Pet Adoption Database** | Normalized schema from an ER diagram, with keys, joins and reports | MySQL | [Code](https://github.com/Vineetsing9019/SQLProject) |
 
-## 🛠 Tech stack
+## Tech stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -56,21 +50,26 @@ A streaming-style portfolio: pick a profile, then browse my projects, experience
 ![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-## 📚 Daily practice
+## Certificates
+
+All four from I.T. Vedant, Mumbai. Full images: [certificates repo](https://github.com/Vineetsing9019/certificates)
+
+| Course | Date |
+|---|---|
+| [Web Development Essentials](https://github.com/Vineetsing9019/certificates/blob/main/images/web-development-essentials.jpg) | Jun 2026 |
+| [Java Essentials](https://github.com/Vineetsing9019/certificates/blob/main/images/java-essentials.jpg) | Sep 2026 |
+| [SQL Deep Dive](https://github.com/Vineetsing9019/certificates/blob/main/images/sql-deep-dive.jpg) | Sep 2026 |
+| [JavaScript Essentials](https://github.com/Vineetsing9019/certificates/blob/main/images/javascript-essentials.jpg) | Oct 2026 |
+
+## Daily practice
 
 [JavaPractice](https://github.com/Vineetsing9019/JavaPractice) · [SpringPractice](https://github.com/Vineetsing9019/SpringPractice) · [ReactPractice](https://github.com/Vineetsing9019/ReactPractice) · [JavaScriptPractice](https://github.com/Vineetsing9019/JavaScriptPractice) · [WebDevelopmentPractice](https://github.com/Vineetsing9019/WebDevelopmentPractice)
-
-## 🏅 Certifications
-
-- **Web Development Essentials**, I.T. Vedant (Jun 2026)
-- **SQL Deep Dive**, I.T. Vedant (Sep 2026)
 
 ---
 
 <div align="center">
 
-📫 **vinygirase@gmail.com** · [LinkedIn](https://www.linkedin.com/in/vineetsing-girase) · [Portfolio](https://vineetsing9019.github.io/portfolio/)
+**vinygirase@gmail.com** · [LinkedIn](https://www.linkedin.com/in/vineetsing-girase) · [Portfolio](https://vineetsing9019.github.io/)
 
 </div>
