@@ -25,6 +25,7 @@
 
 | Project | What it does | Tech | Links |
 |---|---|---|---|
+| **JeevSetu** | Animal emergency SOS app: send a photo + live location, nearby people help, nearest vet clinics on a map | React · Spring Boot · Spring Security · JPA · MySQL · Leaflet | [Live](https://vineetsing9019.github.io/JeevSetu-FullStack/) · [Code](https://github.com/Vineetsing9019/JeevSetu-FullStack) |
 | **ShopKart** | Online shop: products, search, cart; USER / ADMIN roles with JWT login | Spring Boot · Spring Security · JWT · JPA · MySQL · React | [Code](https://github.com/Vineetsing9019/ShopKart) |
 | **PetHaven** | Shelter REST API: users request a pet, admins approve or reject; BCrypt, roles, paging | Spring Boot · Spring Security · MySQL · JUnit · Mockito | [Code](https://github.com/Vineetsing9019/PetHaven) |
 | **MiTu AI** | Chat with your PDFs: answers with page citations using RAG | Java 21 · Spring Boot 3 · Gemini · Docker | [Live](https://mitu-ai.onrender.com) · [Code](https://github.com/Vineetsing9019/MiTu-AI) |
