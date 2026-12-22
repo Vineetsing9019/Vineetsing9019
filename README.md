@@ -2,7 +2,7 @@
 
 # Vineetsing Girase
 
-**Java Full Stack Developer** · Spring Boot · Spring Security · MySQL · React
+**Full Stack Developer** (Java · Spring Boot · React · MySQL) · **AI-assisted development**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-vineetsing9019.github.io-15171A?style=for-the-badge)](https://vineetsing9019.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vineetsing--girase-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vineetsing-girase)
@@ -15,22 +15,29 @@
 
 ## About me
 
-- **Software Developer Intern at Tsunami by HTI** (Sep–Dec 2026): helped move a live training platform to PostgreSQL (117,000+ records, 57 tables) and wrote SQL for 220+ backend workflows
+- **Software Developer Intern at Tsunami by HTI** (Sep–Dec 2026): helped move a live training platform to PostgreSQL (117,000+ records, 57 tables) and wrote and tested SQL for 220+ backend workflows
 - BCA graduate (First Class, 2025), trained in **Java Full Stack Development at I.T. Vedant** (2026)
-- I build REST APIs with **Spring Boot and Spring Data JPA**, secure them with **Spring Security and JWT**, store data in **MySQL** and connect them to **React** front ends
-- Every project below has its source code here, and most have a live demo
-- Badlapur, Mumbai · open to **entry-level Java Full Stack / Java Backend Developer roles**
+- I build web apps with a **React** front end, a **Spring Boot REST API** (JWT authentication, User / Admin authorization) and a **MySQL** database, and deploy them online
+- Badlapur, Maharashtra · open to **entry-level Full Stack / Java Developer roles**
+
+## How I build with AI
+
+- I use **Claude** and **ChatGPT** as coding assistants: I break the requirement into small steps and give clear, structured prompts (goal, tech stack, rules, expected output, tests)
+- I **read, run and test** every piece of AI-written code (Postman and the browser) and fix what is wrong before it goes live
+- I check it for security: hashed passwords, role checks, validated input, no secrets in the code
 
 ## Projects
 
+All of these are deployed and live. The free servers sleep when nobody uses them, so the first visit can take about a minute.
+
 | Project | What it does | Tech | Links |
 |---|---|---|---|
-| **JeevSetu** | Animal emergency SOS app: send a photo + live location, nearby people help, nearest vet clinics on a map | React · Spring Boot · Spring Security · JPA · MySQL · Leaflet | [Live](https://vineetsing9019.github.io/JeevSetu-FullStack/) · [Code](https://github.com/Vineetsing9019/JeevSetu-FullStack) |
-| **ShopKart** | Online shop: products, search, cart; USER / ADMIN roles with JWT login | Spring Boot · Spring Security · JWT · JPA · MySQL · React | [Code](https://github.com/Vineetsing9019/ShopKart) |
-| **PetHaven** | Shelter REST API: users request a pet, admins approve or reject; BCrypt, roles, paging | Spring Boot · Spring Security · MySQL · JUnit · Mockito | [Code](https://github.com/Vineetsing9019/PetHaven) |
-| **MiTu AI** | Chat with your PDFs: answers with page citations using RAG | Java 21 · Spring Boot 3 · Gemini · Docker | [Live](https://mitu-ai.onrender.com) · [Code](https://github.com/Vineetsing9019/MiTu-AI) |
-| **Paw Friends** | Pet adoption website: browse, filter, adopt; admin approves requests | React · React Router · React Hook Form · Bootstrap 5 | [Live](https://vineetsing9019.github.io/pet-adoption-website/) · [Code](https://github.com/Vineetsing9019/pet-adoption-website) |
-| **Mehfil** | Online Antakshari: friends join from a WhatsApp link and sing over live voice and video | Node.js · Socket.IO · WebRTC | [Live](https://mehfil-antakshari.onrender.com) · [Code](https://github.com/Vineetsing9019/mehfil-antakshari) |
+| **JeevSetu** | Animal emergency SOS app: send a photo and location of a hurt animal; nearby helpers see it sorted by distance and update it from Open to Safe | React · Spring Boot · JWT · MySQL · Leaflet | [Live](https://vineetsing9019.github.io/JeevSetu-FullStack/) · [Code](https://github.com/Vineetsing9019/JeevSetu-FullStack) |
+| **Paw Friends** | Free pet adoption website: email OTP sign-up, adoption requests with tracking, admin approvals | React · Spring Boot · JWT · MySQL | [Live](https://vineetsing9019.github.io/PawFriends-FullStack/) · [Code](https://github.com/Vineetsing9019/PawFriends-FullStack) |
+| **MiTu AI** | Chat with your PDF: finds the matching part of the document and the Gemini AI answers with the source page | Java · Spring Boot · Gemini API | [Live](https://mitu-ai.onrender.com) · [Code](https://github.com/Vineetsing9019/MiTu-AI) |
+| **ShopKart** | Online shop: products, search and cart, with USER / ADMIN roles and JWT login | React · Spring Boot · Spring Security · JWT · MySQL | [Live](https://vineetsing9019.github.io/ShopKart/) · [Code](https://github.com/Vineetsing9019/ShopKart) |
+| **PetHaven** | Animal shelter REST API (users request a pet, admins approve or reject) and its React front end | Spring Boot · Spring Security · MySQL · React | [API docs](https://pethaven-demo-api.onrender.com/swagger-ui/index.html) · [Site](https://vineetsing9019.github.io/PetHaven-React/) · [API code](https://github.com/Vineetsing9019/PetHaven) · [Site code](https://github.com/Vineetsing9019/PetHaven-React) |
+| **Mehfil** | Online Antakshari: friends join from a WhatsApp link and sing together | JavaScript · Socket.IO | [Live](https://mehfil-antakshari.onrender.com) · [Code](https://github.com/Vineetsing9019/mehfil-antakshari) |
 | **Currency Converter** | Live exchange rates for 166 currencies | JavaScript · Fetch API | [Live](https://vineetsing9019.github.io/JavaScriptProject/) · [Code](https://github.com/Vineetsing9019/JavaScriptProject) |
 | **Pet Management System** | Console CRUD app with the DAO pattern and PreparedStatement | Core Java · JDBC · MySQL | [Code](https://github.com/Vineetsing9019/JavaProject) |
 | **Pet Adoption Database** | Normalized schema from an ER diagram, with keys, joins and reports | MySQL | [Code](https://github.com/Vineetsing9019/SQLProject) |
@@ -48,11 +55,18 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker_(basics)-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white)
+
+## GitHub stats
+
+<p>
+  <img height="165" src="https://streak-stats.demolab.com/?user=Vineetsing9019&hide_border=true" alt="Contribution streak">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vineetsing9019&layout=compact&hide_border=true" alt="Top languages">
+</p>
 
 ## Certificates
 
